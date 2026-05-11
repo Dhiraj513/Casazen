@@ -1,0 +1,54 @@
+import React from 'react';
+
+export default function Logo({ light = false }) {
+  return (
+    <div className="flex flex-col items-center">
+      <div className="w-12 h-12 relative flex items-center justify-center">
+        {/* Background Circle */}
+        <div className="absolute inset-0 bg-royal-green rounded-full shadow-lg" />
+        
+        {/* Stylized CZ Mark */}
+        <svg 
+          viewBox="0 0 100 100" 
+          className="w-8 h-8 relative z-10"
+          fill="none" 
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          {/* Elegant Serif C */}
+          <path 
+            d="M50 35C45 35 40 38 38 45C36 52 38 65 48 65" 
+            stroke="#D4AF37" 
+            strokeWidth="4" 
+            strokeLinecap="round"
+          />
+          {/* Elegant Serif Z */}
+          <path 
+            d="M40 38H65L40 65H65" 
+            stroke="#D4AF37" 
+            strokeWidth="4" 
+            strokeLinejoin="round" 
+            strokeLinecap="round"
+          />
+        </svg>
+      </div>
+      
+      <div className="mt-2 flex flex-col items-center leading-tight">
+        <span className={`text-[11px] tracking-[0.4em] font-bold uppercase ${light ? 'text-white' : 'text-royal-green'}`}>
+          CASAZEN
+        </span>
+        <span className="text-[7px] tracking-[0.6em] font-medium uppercase text-gold">
+          HOSPITALITY
+        </span>
+      </div>
+      
+      <div className="mt-1 flex items-center gap-2">
+        <div className="h-[0.5px] w-3 bg-gold/50" />
+        <span className="text-[5px] tracking-[0.3em] font-bold uppercase text-white/30">
+          Kathmandu, Nepal
+        </span>
+        <div className="h-[0.5px] w-3 bg-gold/50" />
+      </div>
+    </div>
+  );
+}
+

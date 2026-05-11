@@ -1,0 +1,93 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import Services from './components/Services';
+import FeaturedProperties from './components/FeaturedProperties';
+import IncomeCalculator from './components/IncomeCalculator';
+import Contact from './components/Contact';
+import Logo from './components/Logo';
+
+export default function App() {
+  return (
+    <main className="min-h-screen bg-soft-white">
+      <Navbar />
+      <Hero />
+      <Services />
+      <IncomeCalculator />
+      <FeaturedProperties />
+      
+      {/* Lifestyle Accent Section */}
+      <section className="py-32 relative h-[70vh] flex items-center justify-center text-center overflow-hidden">
+        <img 
+          src="https://images.unsplash.com/photo-1542152671-6ff9bbd34226?auto=format&fit=crop&q=80&w=2000"
+          className="absolute inset-0 w-full h-full object-cover"
+          alt="Traditional Architecture Kathmandu"
+          referrerPolicy="no-referrer"
+        />
+        <div className="absolute inset-0 bg-royal-green/80 backdrop-blur-[1px]" />
+        <div className="relative z-10 px-6 max-w-5xl mx-auto">
+          <div className="flex justify-center mb-10">
+             <div className="h-[2px] w-12 bg-gold" />
+          </div>
+          <h2 className="text-white text-4xl md:text-6xl font-serif mb-8 leading-[1.2]">
+            “Stress-free ownership, premium hospitality, र <br /> उच्च स्तरको <span className="text-gold italic font-light">property management</span>।”
+          </h2>
+          <Logo light={true} />
+        </div>
+      </section>
+
+      <Contact />
+
+      <footer className="bg-royal-green py-24 border-t border-white/5">
+        <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-16">
+          <div className="col-span-2">
+            <div className="mb-10 scale-90 origin-left">
+              <Logo light={true} />
+            </div>
+            <p className="text-white/30 max-w-sm leading-relaxed text-[13px] mb-10 font-light">
+              Transforming Kathmandu's luxury property market through professional short-term rental management and boutique hospitality services. Elevating properties to global standards.
+            </p>
+            <div className="text-gold font-serif italic text-2xl">
+              Own Property. Earn More. Stress Less.
+            </div>
+          </div>
+          
+          <div>
+            <h4 className="text-white text-[10px] uppercase tracking-[0.3em] font-bold mb-8">Navigation</h4>
+            <ul className="space-y-5 text-white/40 text-[11px] uppercase tracking-widest font-bold">
+              <li><a href="#services" className="hover:text-gold transition-colors">Our Services</a></li>
+              <li><a href="#management" className="hover:text-gold transition-colors">Portfolio</a></li>
+              <li><a href="#calculator" className="hover:text-gold transition-colors">ROI Potential</a></li>
+              <li><a href="#contact" className="hover:text-gold transition-colors">Free Consultation</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="text-white text-[10px] uppercase tracking-[0.3em] font-bold mb-8">Social</h4>
+            <ul className="space-y-5 text-white/40 text-[11px] uppercase tracking-widest font-bold">
+              <li><a href="#" className="hover:text-gold transition-colors">Instagram</a></li>
+              <li><a href="#" className="hover:text-gold transition-colors">Facebook</a></li>
+              <li><a href="#" className="hover:text-gold transition-colors">LinkedIn</a></li>
+              <li><a href="#" className="hover:text-gold transition-colors">TikTok</a></li>
+            </ul>
+          </div>
+        </div>
+        
+        <div className="max-w-7xl mx-auto px-6 mt-24 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between gap-6">
+          <p className="text-white/10 text-[9px] uppercase tracking-[0.4em] font-bold">
+            © 2026 CasaZen Hospitality Nepal. All rights reserved.
+          </p>
+          <div className="flex gap-8">
+             <p className="text-white/10 text-[9px] uppercase tracking-[0.4em] font-bold">Privacy Policy</p>
+             <p className="text-white/10 text-[9px] uppercase tracking-[0.4em] font-bold">Terms of Service</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+  );
+}
+
